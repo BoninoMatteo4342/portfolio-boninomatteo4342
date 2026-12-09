@@ -134,4 +134,4 @@ Il sito è stato sviluppato **100% da zero**, senza framework, librerie esterne 
 ## 🌍 Pubblicazione Online
 
 Il sito è ospitato gratuitamente tramite **GitHub Pages** ed è consultabile al seguente indirizzo:
-👉 **[Inserisci qui il link di GitHub Pages una volta attivato]**
+👉 **https://boninomatteo4342.github.io/portfolio-boninomatteo4342/**
