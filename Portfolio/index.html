@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="portfolio, bonino matteo, matteo bonino, progetti scolastici">
+    <meta name="description" content="Portfolio personale di Bonino Matteo - informazioni su di me, progetti scolastici, competenze, percorso scolastico e contatti">
+    <meta name="author" content="Bonino Matteo">
+    <title>Portfolio - Matteo Bonino</title>
+    <link rel="icon" href="./img/MB_logo.ico">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!-- CheckBox nascosta per il cambio del tema del sito -->
+    <input type="checkbox" id="toggle-tema" hidden>
+    <div id="sito">
+        <!-- Barra in alto per la navigazione -->
+        <nav class="top-bar">
+            <h1 hidden>Menu principale</h1>
+            <!-- Ancora all'inizio del sito -->
+            <a href="#" data-tooltip="Torna in cima"> <!-- Logo con le iniziali --> </a>
+
+            <!-- Ancore alle varie sezioni del <main> -->
+            <a href="#info" data-tooltip="Vai alle mie informazioni">Chi sono</a>
+            <a href="#skills" data-tooltip="Vai alle mie competenze">Competenze</a>
+            <a href="#projects" data-tooltip="Vai ai miei progetti">Progetti</a>
+            <a href="#studies" data-tooltip="Vai al mio percorso di studi">Percorso di studi</a>
+            <a href="#contacts" data-tooltip="Vai ai miei contatti utili">Contatti</a>
+
+            <!-- Label per la CheckBox -->
+            <label for="toggle-tema"></label>
+        </nav>
+        <div class="barra-progresso"> <!-- Contenitore per la barra di progresso --> </div>
+        <header>
+            <h1> <!-- Spazio per il logo --> </h1>
+            <span>Matteo</span><span>Bonino</span>
+            <nav>
+                <h1 hidden>Menu di navigazione esteso</h1>
+                <ul>
+                    <!-- &#8658; è il codice decimale per la freccia rivolta verso destra -->
+                    <li data-tooltip="Vai alle mie informazioni"><a href="#info">Informazioni su chi sono</a><span>&#8658;</span></li>
+                    <li data-tooltip="Vai alle mie competenze"><a href="#skills">Le mie competenze</a><span>&#8658;</span></li>
+                    <li data-tooltip="Vai ai miei progetti"><a href="#projects">Alcuni miei progetti</a><span>&#8658;</span></li>
+                    <li data-tooltip="Vai al mio percorso di studi"><a href="#studies">Il mio percorso di studi</a><span>&#8658;</span></li>
+                    <li data-tooltip="Vai ai miei contatti utili"><a href="#contacts">Contatti utili</a><span>&#8658;</span></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <section id="info">
+                <h1 hidden>Informazioni</h1>
+                <div class="wrapper">
+                    <input type="checkbox" id="open-info" checked hidden>
+                    <label for="open-info" class="intestazione-sezione">
+                        <span class="titolo-sezione">Informazioni</span>
+                        <!-- &#9662; è il codice decimale per il triangolino pieno rivolto verso il basso -->
+                        <span class="freccia">&#9662;</span>
+                    </label>
+                    <div class="contenuto">
+                        <div class="info-griglia">
+                            <!-- Colonna sinistra: Avatar e badge generici -->
+                            <div class="info-sinistra">
+                                <div class="avatar-container">
+                                    <img src="./img/MB_avatar.webp" alt="Avatar di Matteo Bonino">
+                                </div>
+                                <div class="badge-rapidi">
+                                    <span class="badge">Studente IT</span>
+                                    <span class="badge">Developer</span>
+                                    <span class="badge">Amante del Nord Europa</span>
+                                </div>
+                            </div>
+
+                            <!-- Colonna destra: Presentazione testuale -->
+                            <div class="info-destra">
+                                <h2>Ciao, sono <span>Matteo Bonino</span></h2>
+                                <p class="bio">
+                                    Sono uno studente di Informatica presso l'<b>I.I.S. "Giancarlo Vallauri"</b>, con una grande passione per il mondo dello sviluppo software. Fin dai primi anni di superiori ho capito che programmare non è solo scrivere righe di codice, ma trovare soluzioni logiche a problemi reali.
+                                </p>
+                                <p class="bio">
+                                    Mi affascina in particolare lo <b>sviluppo di applicazioni</b>, la sperimentazione e amministrazione in ambiente <b>Linux</b> e la creazione di <b>tecnologie web</b> moderne e responsive. Mi piace sporcarmi le mani con il codice e comprendere come i diversi sistemi comunichino tra loro.
+                                </p>
+
+                                <!-- Box Passioni -->
+                                <div class="card">
+                                    <div class="bordino-interno">
+                                        <h3>Oltre al codice...</h3>
+                                        <div>
+                                            <strong>Nuoto</strong>
+                                            <span>Lo sport che pratico con costanza e disciplina</span>
+                                        </div>
+                                        <div>
+                                            <strong>Videogiochi</strong>
+                                            <span>Strategia, logica e divertimento</span>
+                                        </div>
+                                        <div>
+                                            <!-- &reg; è il codice per il logo del Registered Mark -->
+                                            <strong>Collezionismo LEGO&reg;</strong>
+                                            <span>Costruzioni, precisione e creatività</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Box Obiettivi Futuri -->
+                                <div class="card">
+                                    <div class="bordino-interno">
+                                        <h3>Obiettivi e Prospettive</h3>
+                                        <p>
+                                            Dopo il diploma, il mio traguardo è proseguire gli studi universitari all'estero, con lo sguardo rivolto verso la <b>Norvegia</b> e il <b>Nord Europa</b>, territori all'avanguardia tecnologica in cui aspiro a stabilirmi e crescere professionalmente.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section id="skills">
+                <h1 hidden>Competenze</h1>
+                <div class="wrapper">
+                    <input type="checkbox" id="open-skills" checked hidden>
+                    <label for="open-skills" class="intestazione-sezione">
+                        <span class="titolo-sezione">Competenze</span>
+                        <!-- &#9662; è il codice decimale per il triangolino pieno rivolto verso il basso -->
+                        <span class="freccia">&#9662;</span>
+                    </label>
+                    <div class="contenuto">
+                        <div class="skills-griglia">
+                            <!-- Card 1: Linguaggi e Sviluppo Web -->
+                            <div class="card">
+                                <div class="bordino-interno">
+                                    <h3>Programmazione &amp; Web</h3>
+                                    <ul>
+                                        <li>
+                                            <strong>HTML5 &amp; CSS3</strong>
+                                            <span>Siti statici</span>
+                                        </li>
+                                        <li>
+                                            <strong>C#</strong>
+                                            <span>Applicazioni console</span>
+                                        </li>
+                                        <li>
+                                            <strong>ANSI C</strong>
+                                            <span>Programmazione strutturata di base</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <!-- Card 2: Strumenti e Ambienti -->
+                            <div class="card">
+                                <div class="bordino-interno">
+                                    <h3>Strumenti &amp; Workflow</h3>
+                                    <ul>
+                                        <li>
+                                            <strong>Visual Studio Code</strong>
+                                            <span>Editor principale per <b>sviluppo web</b> ed <b>ANSI C</b></span>
+                                        </li>
+                                        <li>
+                                            <strong>Visual Studio</strong>
+                                            <span>Sviluppo e debug di applicazioni <b>console</b> in <b>C#</b></span>
+                                        </li>
+                                        <li>
+                                            <strong>Git &amp; GitHub</strong>
+                                            <span>Repository remoti tramite <b>PowerShell</b></span>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <!-- Card 3: Soft Skills -->
+                            <div class="card">
+                                <div class="bordino-interno">
+                                    <h3>Soft Skills &amp; Metodo</h3>
+                                    <ul>
+                                        <li>
+                                            <strong>Apprendimento autonomo</strong>
+                                            <span>Capacità di documentarmi e acquisire nuove tecnologie in autonomia</span>
+                                        </li>
+                                        <li>
+                                            <strong>Lavoro in team</strong>
+                                            <span>Alta efficienza nel problem solving collaborativo e nel confronto</span>
+                                        </li>
+                                        <li>
+                                            <strong>Problem solving individuale</strong>
+                                            <span>Analisi logica e risoluzione di problemi di complessità medio-bassa</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section id="projects">
+                <h1 hidden>Progetti</h1>
+                <div class="wrapper">
+                    <input type="checkbox" id="open-projects" checked hidden>
+                    <label for="open-projects" class="intestazione-sezione">
+                        <span class="titolo-sezione">Progetti</span>
+                        <!-- &#9662; è il codice decimale per il triangolino pieno rivolto verso il basso -->
+                        <span class="freccia">&#9662;</span>
+                    </label>
+                    <div class="contenuto">
+                        <div class="projects-griglia">
+                            <!-- Progetto 1: TPSIT Playground -->
+                            <div class="card">
+                                <div class="bordino-interno">
+                                    <div class="project-header">
+                                        <span class="project-materia">TPSIT &bull; III B INF</span>
+                                        <span class="project-stato">GitHub</span>
+                                    </div>
+                                    <h3>TPSIT Playground</h3>
+                                    <p>
+                                        Repository scolastico gestito dal docente di TPSIT in cui raccolgo tutte le esercitazioni svolte in laboratorio e i compiti assegnati a casa sullo sviluppo web.
+                                    </p>
+                                    <div class="project-tags">
+                                        <span>HTML5</span>
+                                        <span>CSS3</span>
+                                        <span>GitHub</span>
+                                    </div>
+                                    <a href="https://github.com/vallauri-profoscar-2026-27/3-inf-b-tpsi-playground-boninomatteo4342" target="_blank" rel="noopener noreferrer" class="project-link">
+                                        Apri su GitHub &#8599;
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- Progetto 2: Informatica C# -->
+                            <div class="card">
+                                <div class="bordino-interno">
+                                    <div class="project-header">
+                                        <span class="project-materia">Informatica &bull; III B INF</span>
+                                        <span class="project-stato">GitHub</span>
+                                    </div>
+                                    <h3>Progetti Console in C#</h3>
+                                    <p>
+                                        Archivio personale dei programmi e degli esercizi sviluppati durante le ore di Informatica, focalizzati su algoritmi, logica applicativa e programmazione console in C#.
+                                    </p>
+                                    <div class="project-tags">
+                                        <span>C#</span>
+                                        <span>Console App</span>
+                                        <span>Visual Studio</span>
+                                    </div>
+                                    <a href="https://github.com/BoninoMatteo4342/informatica-boninomatteo4342" target="_blank" rel="noopener noreferrer" class="project-link">
+                                        Vedi Repository &#8599;
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- Progetto 3: Sistemi e Reti ANSI C -->
+                            <div class="card">
+                                <div class="bordino-interno">
+                                    <div class="project-header">
+                                        <span class="project-materia">Sistemi e Reti &bull; III B INF</span>
+                                        <span class="project-stato">GitHub</span>
+                                    </div>
+                                    <h3>Codici in ANSI C</h3>
+                                    <p>
+                                        Raccolta di sorgenti scritti durante le ore di Sistemi e Reti, dedicati alla gestione della memoria e risoluzione di problemi strutturati.
+                                    </p>
+                                    <div class="project-tags">
+                                        <span>ANSI C</span>
+                                        <span>Sistemi</span>
+                                        <span>CLI</span>
+                                    </div>
+                                    <a href="https://github.com/BoninoMatteo4342/sistemi-reti-boninomatteo4342" target="_blank" rel="noopener noreferrer" class="project-link">
+                                        Vedi Repository &#8599;
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- Progetto 4: Archivio Drive 2^ Superiore -->
+                            <div class="card">
+                                <div class="bordino-interno">
+                                    <div class="project-header">
+                                        <span class="project-materia">Informatica &bull; II B INF</span>
+                                        <span class="project-stato">Google Drive</span>
+                                    </div>
+                                    <h3>Archivio Progetti Base in C</h3>
+                                    <p>
+                                        Cartella contenente i miei primi programmi ed esercizi introduttivi realizzati in linguaggio C al secondo anno, utili per consolidare le basi della programmazione strutturata.
+                                    </p>
+                                    <div class="project-tags">
+                                        <span>Linguaggio C</span>
+                                        <span>Basi</span>
+                                        <span>Drive</span>
+                                    </div>
+                                    <a href="https://drive.google.com/drive/folders/1HY0-prW--YxusLFrdtVzGPGN5vyzmKD0" target="_blank" rel="noopener noreferrer" class="project-link">
+                                        Apri cartella Drive &#8599;
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section id="studies">
+                <h1 hidden>Studi</h1>
+                <div class="wrapper">
+                    <input type="checkbox" id="open-studies" checked hidden>
+                    <label for="open-studies" class="intestazione-sezione">
+                        <span class="titolo-sezione">Studi</span>
+                        <!-- &#9662; è il codice decimale per il triangolino pieno rivolto verso il basso -->
+                        <span class="freccia">&#9662;</span>
+                    </label>
+                    <div class="contenuto">
+                        <div class="timeline">
+                            <!-- Tappa 1: Scuole Superiori (Attuale) -->
+                            <div class="timeline-item attuale">
+                                <span class="timeline-pallino"></span>
+                                <div class="card">
+                                    <div class="bordino-interno">
+                                        <span class="timeline-periodo">In corso &bull; Indirizzo Informatica</span>
+                                        <h3>I.I.S. "Giancarlo Vallauri" &mdash; Fossano</h3>
+                                        <p>
+                                            Frequento l'indirizzo di Informatica e Telecomunicazioni, approfondendo programmazione strutturata e ad oggetti, sistemi operativi, reti e sviluppo web.
+                                        </p>
+                                        <ul>
+                                            <li>
+                                                <strong>Certificazione ICDL Base</strong>
+                                                <span>Conseguita superando i moduli <i>Computer Essentials</i>, <i>Online Essentials</i>, <i>Word Processing</i> e <i>Spreadsheets</i>.</span>
+                                            </li>
+                                            <li>
+                                                <strong>Olimpiadi di Informatica a Squadre (OIS)</strong>
+                                                <span>Partecipazione attiva alle competizioni algoritmiche e di programmazione competitiva.</span>
+                                            </li>
+                                            <li>
+                                                <strong>Olimpiadi di Problem Solving (OPS)</strong>
+                                                <span>Esperienza nelle gare a squadre basate su logica, pensiero computazionale e risoluzione di problemi.</span>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Tappa 2: Scuole Medie -->
+                            <div class="timeline-item">
+                                <span class="timeline-pallino"></span>
+                                <div class="card">
+                                    <div class="bordino-interno">
+                                        <span class="timeline-periodo">Scuola Secondaria di I Grado</span>
+                                        <h3>Scuola Media di Caramagna Piemonte</h3>
+                                        <p>
+                                            Percorso di istruzione secondaria di primo grado, durante il quale ho affiancato allo studio curricolare il potenziamento delle lingue straniere.
+                                        </p>
+                                        <ul>
+                                            <li>
+                                                <strong>Certificazione Trinity Grade 4 (Livello A2.2)</strong>
+                                                <span>Esame orale di lingua inglese.</span>
+                                            </li>
+                                            <li>
+                                                <strong>Certificazione DELF A2 (Livello A2.2)</strong>
+                                                <span>Diploma ufficiale di lingua francese.</span>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Tappa 3: Scuole Elementari -->
+                            <div class="timeline-item">
+                                <span class="timeline-pallino"></span>
+                                <div class="card">
+                                    <div class="bordino-interno">
+                                        <span class="timeline-periodo">Scuola Primaria</span>
+                                        <h3>Scuola Elementare di Caramagna Piemonte</h3>
+                                        <p>
+                                            Formazione scolastica di base e primi approcci con la logica matematica e gli strumenti digitali.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section id="contacts">
+                <h1 hidden>Contatti</h1>
+                <div class="wrapper">
+                    <input type="checkbox" id="open-contacts" checked hidden>
+                    <label for="open-contacts" class="intestazione-sezione">
+                        <span class="titolo-sezione">Contatti</span>
+                        <!-- &#9662; è il codice decimale per il triangolino pieno rivolto verso il basso -->
+                        <span class="freccia">&#9662;</span>
+                    </label>
+                    <div class="contenuto">
+                        <!-- Card 1: Modulo di contatto con stato di invio in puro CSS (:target) -->
+                        <div class="card" id="modulo-contatti">
+                            <div class="bordino-interno">
+                                <div class="form-contenuto">
+                                    <h3>Scrivimi un messaggio</h3>
+                                    <form action="#modulo-contatti">
+                                        <input type="text" name="cognome" placeholder="Cognome" required>
+                                        <input type="text" name="nome" placeholder="Nome" required>
+                                        <textarea name="messaggio" rows="5" placeholder="Scrivi qui il tuo messaggio..." required></textarea>
+                                        <div class="form-bottoni">
+                                            <input type="reset" value="Cancella tutto">
+                                            <input type="submit" value="Invia messaggio">
+                                        </div>
+                                    </form>
+                                </div>
+                                <div class="form-conferma">
+                                    <h1>Messaggio inviato con successo!</h1>
+                                    <a href="#contacts" class="btn-riapri">Invia un altro messaggio</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 2: Recapiti diretti -->
+                        <div class="card">
+                            <div class="bordino-interno">
+                                <h3>Recapiti diretti</h3>
+                                <div>
+                                    <strong>E-mail</strong>
+                                    <span>portfolio.email.esempio@gmail.com</span>
+                                </div>
+                                <div>
+                                    <strong>Telefono</strong>
+                                    <span>+39 000 000 0000</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer>
+            <div class="linea-footer"></div>
+            <p class="autore">Portfolio personale di <span>Matteo Bonino</span></p>
+            <p class="info-scuola">I.I.S. "Giancarlo Vallauri" - Progetto di TPSIT (HTML5 &amp; CSS3)</p>
+            <p class="copyright">&copy; 2026 Matteo Bonino - Tutti i diritti riservati | <a href="#">Torna in cima &uarr;</a></p>
+        </footer>
+    </div>
+</body>
+</html>
